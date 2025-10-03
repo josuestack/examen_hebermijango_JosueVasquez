@@ -1,0 +1,1 @@
+console.log('Ejemplo de inventario autolote - Proyecto de Josue Vasquez');
